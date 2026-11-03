@@ -1,106 +1,96 @@
-<h2 align="left">Hi! My name is @Aldo, I am a Software Developer from Paraguay</h2>
-
-<p align="left">
-  I'm passionate about web development and logic, as well as science in general. This is a brief introduction to my GitHub profile. I love soccer and adventures. I'm a CS2 and War Thunder ace player.
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:53b14f&height=200&section=header&text=Aldo%20Carrizo&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Paraguay%20%F0%9F%87%B5%F0%9F%87%BE&descAlignY=60&descSize=18&animation=fadeIn" alt="Aldo Carrizo header" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/A-Carrizo">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=53B14F&center=true&vCenter=true&width=600&lines=Hi!+I'm+Aldo+%F0%9F%91%8B;Web+developer+%26+logic+lover;Science+enthusiast+%F0%9F%94%AC;CS2+%26+War+Thunder+ace+%F0%9F%8E%AE" alt="Typing intro" />
+  </a>
+</p>
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/devaldocarrizo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/Krritzo_2k/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:aldocarrizo841@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <img src="https://komarev.com/ghpvc/?username=A-Carrizo&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/devaldocarrizo/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="42" height="30" alt="linkedin logo" /></a>
-  <a href="https://www.instagram.com/Krritzo_2k/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="42" height="30" alt="instagram logo" /></a>
-  <a href="mailto:aldocarrizo841@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="42" height="30" alt="gmail logo" /></a>
-</div>
+---
 
-###
+## 🙋‍♂️ About me
 
-<h2 align="left">👾 Skills</h2>
+<img align="right" height="170" alt="coding pixel art" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cjB5bzVnZzl4OGR1amZqbWNzNW5ma29zZ2pteWVlaWplaHc5cmY0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/ua7vVw9awZKWwLSYpW/giphy.gif" />
 
-###
+- 💻 **Software Developer** from **Paraguay** 🇵🇾
+- 🌐 Passionate about **web development** and **logic**
+- 🔬 Curious about **science** in general
+- ⚽ I love **soccer** and **adventures**
+- 🎮 **CS2** and **War Thunder** ace player
+- 📫 Reach me at **aldocarrizo841@gmail.com**
 
-<img
-  align="right"
-  height="150"
-  alt="coding pixel art"
-  src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cjB5bzVnZzl4OGR1amZqbWNzNW5ma29zZ2pteWVlaWplaHc5cmY0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/ua7vVw9awZKWwLSYpW/giphy.gif"
-/>
+<br clear="right" />
 
+---
 
-###
+## 🛠️ Tech stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" height="30" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" height="30" alt="sequelize logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="30" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="30" alt="ssh logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="30" alt="slack logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="30" alt="windows8 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="30" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/latex/008080" height="30" alt="latex logo"  />
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="140"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,html,css,latex" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap,figma" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,sequelize,postman" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,grafana,vscode" alt="DevOps and tools" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>OS</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Operating systems" /></td>
+  </tr>
+</table>
 
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/SSH-231F20?style=flat-square&logo=openssh&logoColor=white" alt="SSH" />
+  <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack" />
+</p>
 
-<h2 align="left">🎧 Spotify recently played</h2>
+---
 
-###
+## 📊 GitHub stats
 
-<div align="center">
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A-Carrizo&theme=github_dark" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=A-Carrizo&theme=github_dark" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=A-Carrizo&hide_border=true&background=0d1117&ring=53b14f&fire=1f6feb&currStreakLabel=53b14f&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
+</p>
+
+---
+
+## 🎧 Now playing
+
+<p align="center">
   <a href="https://open.spotify.com/user/22ldgzsblpnei54y5geyi5ynq">
     <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=22ldgzsblpnei54y5geyi5ynq&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false" alt="Spotify recently played" />
   </a>
-</div>
+</p>
 
-
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:53b14f,50:1f6feb,100:0d1117&height=120&section=footer" alt="footer" width="100%" />

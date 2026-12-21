@@ -33,56 +33,12 @@
 
 ---
 
-## 🚀 Featured projects
-
-Two Windows desktop systems for running a hardware store.
-
-### 🔩 [Tornillo-System](https://github.com/A-Carrizo/Tornillo-System)
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-  <img src="https://img.shields.io/badge/Windows%20Forms-0078D4?style=flat-square" alt="Windows Forms" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/xUnit-5E1F87?style=flat-square" alt="xUnit" />
-</p>
-
-<a href="https://github.com/A-Carrizo/Tornillo-System"><img src="https://raw.githubusercontent.com/A-Carrizo/Tornillo-System/main/docs/capturas/05-vender.png" alt="Tornillo-System sales screen" width="100%" /></a>
-
-- **Point of sale** with barcode scanning, split payments, receipts and PDF vouchers
-- **Stock** sold by unit, fraction or box, with photos and minimum-stock alerts
-- **Prices in guaraníes**, with US dollar and Brazilian real equivalents
-- **Cash register, purchasing and customer credit**, plus Excel and PDF reports
-- **Editable roles** with 22 permissions, checked in the service layer, and an audit log
-
-[Download](https://github.com/A-Carrizo/Tornillo-System/releases/latest) · [Manual (Spanish)](https://github.com/A-Carrizo/Tornillo-System/blob/main/docs/MANUAL.md)
-
-### 🧰 [FerreStock](https://github.com/A-Carrizo/FerreStock)
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%20Framework%204.8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.8" />
-  <img src="https://img.shields.io/badge/Windows%20Forms-0078D4?style=flat-square" alt="Windows Forms" />
-  <img src="https://img.shields.io/badge/SQL%20Server%20LocalDB-CC2927?style=flat-square" alt="SQL Server LocalDB" />
-  <img src="https://img.shields.io/badge/WiX-4B5563?style=flat-square" alt="WiX" />
-</p>
-
-- **Offline installer** that detects and includes everything the app needs, database engine included
-- **Quotes** that convert into sales at the quoted price, only once and only if there is stock
-- **Returns and voids** through credit notes that restore stock
-- **Retail and wholesale prices**, customer accounts, cash reconciliation and CSV reports
-- **Demo mode** with sample data in its own database, separate from the real one
-
-[Download](https://github.com/A-Carrizo/FerreStock/releases/latest) · [User guide (Spanish)](https://github.com/A-Carrizo/FerreStock#readme)
-
----
-
 ## 🛠️ Tech stack
 
 <table align="center">
   <tr>
     <td align="center" width="140"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,py,html,css,latex" alt="Languages" /></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,py,cs,html,css,latex" alt="Languages" /></td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
@@ -90,7 +46,7 @@ Two Windows desktop systems for running a hardware store.
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,sequelize,postman" alt="Backend" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,dotnet,sequelize,postman" alt="Backend" /></td>
   </tr>
   <tr>
     <td align="center"><b>Databases</b></td>
@@ -111,6 +67,16 @@ Two Windows desktop systems for running a hardware store.
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/SSH-231F20?style=flat-square&logo=openssh&logoColor=white" alt="SSH" />
   <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack" />
+</p>
+
+---
+
+## 🔗 My repositories
+
+<p align="center">
+  <a href="https://github.com/A-Carrizo?tab=repositories"><img src="assets/qr-github.png" width="180" alt="QR code to my GitHub repositories" /></a>
+  <br />
+  Scan the code or visit <a href="https://github.com/A-Carrizo?tab=repositories"><b>github.com/A-Carrizo</b></a>
 </p>
 
 ---
